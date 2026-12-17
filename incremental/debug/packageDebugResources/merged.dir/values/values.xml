@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">听见 · 随身字幕</string>
+    <string name="btn_clear">清屏</string>
+    <string name="btn_flip">翻转</string>
+    <string name="btn_font_down">A-</string>
+    <string name="btn_font_up">A+</string>
+    <string name="btn_import">导入模型</string>
+    <string name="btn_save">保存</string>
+    <string name="btn_start">开始实时字幕</string>
+    <string name="btn_stop">停止</string>
+    <string name="hint_caption">点「开始实时字幕」，把手机放在说话人附近。\n字幕会一句一句出现在这里。</string>
+    <string name="hint_model">未找到语音模型，请先点「导入模型」</string>
+    <style name="Theme.TingJian" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">#000000</item>
+        <item name="colorPrimary">#FFD400</item>
+        <item name="colorAccent">#FFD400</item>
+        <item name="android:textColorPrimary">#FFFFFF</item>
+        <item name="android:statusBarColor">#000000</item>
+        <item name="android:navigationBarColor">#000000</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
