@@ -1,0 +1,30 @@
+R_DEF: Internal format may change without notice
+local
+id btnClear
+id btnExit
+id btnFontDown
+id btnFontUp
+id btnImportHome
+id btnStartHome
+id btnStop
+id captionPanel
+id homePanel
+id pbLevel
+id svCaption
+id tvCaption
+id tvHomeHint
+id tvStatus
+layout activity_main
+string app_name
+string btn_clear
+string btn_flip
+string btn_font_down
+string btn_font_up
+string btn_import
+string btn_save
+string btn_start
+string btn_stop
+string hint_caption
+string hint_model
+style Theme.TingJian
+xml file_paths
